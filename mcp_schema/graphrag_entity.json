@@ -1,0 +1,25 @@
+{
+  "name": "graphrag_entity",
+  "description": "Inspect an entity node card, co-occurring entities, semantic relations, and multi-hop graph paths.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "max_hops": {
+        "type": "integer",
+        "default": 2
+      },
+      "db_path": {
+        "type": "string"
+      },
+      "profile": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "name"
+    ]
+  }
+}

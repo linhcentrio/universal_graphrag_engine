@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "universal-graphrag-engine"
+version = "1.0.0"
+description = "Universal Domain-Agnostic GraphRAG, Tabular Formula Provenance & AI Corpus Curation Engine for AGY Agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Antigravity AI Engineering"}
+]
+dependencies = [
+    "openpyxl>=3.1.0",
+    "mcp>=1.0.0",
+    "pypdf>=4.0.0",
+    "pytest>=8.0.0",
+]
+
+[project.optional-dependencies]
+deepdoc = ["docling>=2.0.0"]
+cad = ["ezdxf>=1.1.0"]
+vec = ["sqlite-vec>=0.1.1"]
+
+[project.scripts]
+agy-graphrag = "universal_graphrag.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["universal_graphrag*"]

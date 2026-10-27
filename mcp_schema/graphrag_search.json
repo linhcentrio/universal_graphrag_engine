@@ -1,0 +1,25 @@
+{
+  "name": "graphrag_search",
+  "description": "Hybrid BM25 + Weighted RRF full-text & entity-linked search across all ingested documents and code.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string"
+      },
+      "k": {
+        "type": "integer",
+        "default": 8
+      },
+      "db_path": {
+        "type": "string"
+      },
+      "profile": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "query"
+    ]
+  }
+}

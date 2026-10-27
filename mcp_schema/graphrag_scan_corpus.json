@@ -1,0 +1,34 @@
+{
+  "name": "graphrag_scan_corpus",
+  "description": "Scan a directory tree, filter out noise, curate files into 3 AI Training Tiers, and optionally auto-ingest Tier 1 into GraphRAG.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "folder_path": {
+        "type": "string"
+      },
+      "profile": {
+        "type": "string",
+        "default": "general_software"
+      },
+      "category": {
+        "type": "string",
+        "default": "01_corpus"
+      },
+      "max_depth": {
+        "type": "integer",
+        "default": 10
+      },
+      "auto_ingest_tier1": {
+        "type": "boolean",
+        "default": true
+      },
+      "db_path": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "folder_path"
+    ]
+  }
+}

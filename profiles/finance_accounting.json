@@ -1,0 +1,41 @@
+{
+  "domain_id": "finance_accounting",
+  "domain_name": "Finance, Accounting, ERP & Audit Compliance",
+  "description": "Bộ quy tắc phân tầng dữ liệu cho Tài chính, Kế toán, Kiểm toán báo cáo tài chính, Thuế và ERP.",
+  "skip_dirs": [".git", "__pycache__", ".venv", "node_modules", ".pytest_cache"],
+  "excluded_extensions": [".bak", ".tmp", ".log", ".pyc", ".ds_store", ".ttf", ".otf"],
+  "excluded_keywords": ["game", "movie", "novel", "kiem hiep"],
+  "tier_extensions": {
+    "tier1_gold_text_tabular": [".xlsx", ".xls", ".xlsm", ".csv", ".json", ".parquet", ".doc", ".docx", ".pdf", ".txt", ".md", ".sql", ".py", ".r"],
+    "tier2_domain_binary_ground_truth": [".pbix", ".twbx", ".qvw", ".db", ".sqlite", ".xml", ".xbrl"],
+    "tier3_reference_archive_media": [".mp4", ".mkv", ".zip", ".rar", ".7z"]
+  },
+  "task_domains": [
+    {
+      "name": "financial_statements_ledger",
+      "description": "Báo cáo tài chính (BCTC), Sổ cái (General Ledger), Cân đối kế toán, P&L, Cashflow",
+      "keywords": ["bctc", "balance sheet", "income statement", "p&l", "cashflow", "so cai", "sổ cái", "ledger", "trial balance", "can doi"]
+    },
+    {
+      "name": "tax_regulatory_compliance",
+      "description": "Luật thuế, Thông tư BTC (TT200, TT133), Hóa đơn điện tử, Kiểm toán độc lập",
+      "keywords": ["tt200", "tt133", "thue", "thuế", "vat", "cit", "pit", "kiem toan", "kiểm toán", "audit", "ifrs", "vas", "compliance"]
+    },
+    {
+      "name": "cost_budget_forecasting",
+      "description": "Kế hoạch ngân sách, Phân tích chi phí giá thành (COGS), Dự báo dòng tiền FP&A",
+      "keywords": ["budget", "ngan sach", "ngân sách", "cogs", "gia thanh", "giá thành", "forecast", "fpa", "roi", "npv", "irr"]
+    },
+    {
+      "name": "procurement_ap_ar",
+      "description": "Công nợ phải thu (AR), phải trả (AP), đối soát mua hàng & thanh toán",
+      "keywords": ["cong no", "công nợ", "payable", "receivable", "invoice", "hoa don", "hóa đơn", "po", "reconciliation", "doi soat"]
+    }
+  ],
+  "default_task_domain": "general_finance",
+  "entity_patterns": [
+    {"type": "ACCOUNT_CODE", "regex": "\\b(?:TK\\s*\\d{3,4}|Account\\s*\\d{3,6})\\b"},
+    {"type": "REGULATION", "regex": "\\b(?:TT\\d{2,3}/\\d{4}/TT-BTC|IFRS\\s*\\d+|IAS\\s*\\d+|VAS\\s*\\d+)\\b"},
+    {"type": "METRIC", "regex": "\\b(?:EBITDA|EBIT|COGS|CAPEX|OPEX|NPV|IRR|ROE|ROA)\\b"}
+  ]
+}

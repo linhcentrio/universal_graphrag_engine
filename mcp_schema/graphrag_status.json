@@ -1,0 +1,15 @@
+{
+  "name": "graphrag_status",
+  "description": "Return full status and row counts across Corpus, Document GraphRAG, and Tabular Sheet GraphRAG.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "db_path": {
+        "type": "string"
+      },
+      "profile": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+# ============================================================================
+# Universal GraphRAG Engine — Standalone Runtime & Agent Handover Dependencies
+# Install: pip install -r requirements.txt
+# ============================================================================
+
+# Core Tabular & Formula Evaluation Engine (.xlsx / .xlsm)
+openpyxl>=3.1.0
+
+# Model Context Protocol (FastMCP Server for AGY / Claude / Cursor / OpenCode)
+mcp>=1.0.0
+
+# PDF Text Extraction (used by document_parser.py for .pdf files)
+pypdf>=4.0.0
+
+# Automated E2E & Verification Suite
+pytest>=8.0.0
+
+# ----------------------------------------------------------------------------
+# Optional Deep Document / CAD Extensions (uncomment if needed on target host)
+# ----------------------------------------------------------------------------
+# docling>=2.0.0          # Deep layout & scanned PDF table extraction
+# ezdxf>=1.1.0            # CAD DXF geometry parsing (Tier 2 assets)
+# sqlite-vec>=0.1.1       # Optional SQLite vector extension alongside FTS5

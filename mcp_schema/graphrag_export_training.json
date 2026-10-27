@@ -1,0 +1,28 @@
+{
+  "name": "graphrag_export_training",
+  "description": "Export verified SFT training dataset (.jsonl) and auto-generate DOMAIN_CORPUS_GUIDE.md for AGY.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "output_jsonl_path": {
+        "type": "string"
+      },
+      "output_guide_md_path": {
+        "type": "string"
+      },
+      "max_samples": {
+        "type": "integer",
+        "default": 500
+      },
+      "db_path": {
+        "type": "string"
+      },
+      "profile": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "output_jsonl_path"
+    ]
+  }
+}

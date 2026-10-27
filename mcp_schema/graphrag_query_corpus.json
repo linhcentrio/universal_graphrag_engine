@@ -1,0 +1,28 @@
+{
+  "name": "graphrag_query_corpus",
+  "description": "Query curated training corpus assets by keyword, AI Tier, or task domain.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "keyword": {
+        "type": "string"
+      },
+      "ai_tier": {
+        "type": "string"
+      },
+      "task_domain": {
+        "type": "string"
+      },
+      "limit": {
+        "type": "integer",
+        "default": 20
+      },
+      "db_path": {
+        "type": "string"
+      },
+      "profile": {
+        "type": "string"
+      }
+    }
+  }
+}

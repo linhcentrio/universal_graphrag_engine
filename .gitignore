@@ -1,0 +1,42 @@
+# Environments
+venv/
+.venv/
+env/
+venv_*/
+.env.local
+
+# Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+
+# Builds
+build/
+dist/
+*.egg-info/
+
+# Large Binaries / Weights
+*.tar.gz
+*.zip
+*.rar
+*.7z
+*.onnx
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.mp4
+*.mkv
+
+# Logs
+*.log
+logs/
+.idea/
+.vscode/

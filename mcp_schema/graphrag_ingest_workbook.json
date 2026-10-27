@@ -1,0 +1,21 @@
+{
+  "name": "graphrag_ingest_workbook",
+  "description": "Ingest an Excel workbook (.xlsx), evaluate & reconcile 100% of formulas, build cell/row provenance graph, and audit anomalies.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "xlsx_path": {
+        "type": "string"
+      },
+      "db_path": {
+        "type": "string"
+      },
+      "profile": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "xlsx_path"
+    ]
+  }
+}

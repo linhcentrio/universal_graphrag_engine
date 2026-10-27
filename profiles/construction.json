@@ -1,0 +1,55 @@
+{
+  "domain_id": "construction",
+  "domain_name": "AEC & Construction Engineering (QS, CAD/BIM, Site Supervision)",
+  "description": "Bộ quy tắc phân tầng dữ liệu huấn luyện AI chuyên ngành Xây dựng, Dự toán QS, CAD/BIM và Giám sát hiện trường.",
+  "skip_dirs": [".git", "__pycache__", ".venv", "node_modules", ".next", "dist", "build", ".pytest_cache"],
+  "excluded_extensions": [".bak", ".dwl", ".dwl2", ".tmp", ".log", ".pyc", ".ds_store", ".ttf", ".shx", ".pfb", ".fon", ".otf"],
+  "excluded_keywords": [
+    "japanese light novels", "harry potter", "higashino keigo", "kiem hiep", "kim dung",
+    "kindle books", "facebook marketing", "tiktok power", "dropshipping", "shopify",
+    "tiếng trung", "hsk", "toeic", "ielts", "ghế sofa", "ghe sofa", "cat cnc"
+  ],
+  "tier_extensions": {
+    "tier1_gold_text_tabular": [".xlsx", ".xls", ".xlsm", ".csv", ".json", ".doc", ".docx", ".pdf", ".txt", ".md", ".py", ".lsp", ".lisp", ".sh", ".bat", ".ts", ".js", ".cs"],
+    "tier2_domain_binary_ground_truth": [".dwg", ".dxf", ".ifc", ".rvt", ".rfa", ".step", ".stp", ".fcstd", ".skp"],
+    "tier3_reference_archive_media": [".mp4", ".mkv", ".avi", ".mov", ".wmv", ".rar", ".zip", ".7z", ".bcfzip"]
+  },
+  "task_domains": [
+    {
+      "name": "state_standards_tt12",
+      "description": "Pháp lý, Định mức Thông tư 12/2021/TT-BXD, TCVN, QCVN, Nghị định 06",
+      "keywords": ["tt12", "thong tu", "thông tư", "nghi dinh", "nghị định", "tcvn", "qcvn", "dinh muc", "định mức"]
+    },
+    {
+      "name": "payment_ipc_audit",
+      "description": "Thanh quyết toán IPC, kiểm soát hao hụt, cắt gọt khối lượng thầu phụ",
+      "keywords": ["thanh toan", "thanh toán", "ipc", "kcs", "tham tra", "quyết toán", "hao hut", "hao hụt", "cat got", "cắt gọt"]
+    },
+    {
+      "name": "qs_takeoff",
+      "description": "Bóc tách khối lượng, Tiên lượng BoQ, Dự toán chi phí",
+      "keywords": ["boc tach", "bóc tách", "boq", "tien luong", "tiên lượng", "du toan", "dự toán", "khoi luong", "khối lượng", "takeoff", "rebar schedule", "ctc"]
+    },
+    {
+      "name": "site_supervision_methods",
+      "description": "Cẩm nang thi công hiện trường (Coteccons, Hòa Bình, Vinhomes, Delta), BPTC",
+      "keywords": ["coteccons", "hoa binh", "hoà bình", "vinhomes", "vincom", "delta", "cam nang", "cẩm nang", "quy trinh", "quy trình", "bien phap thi cong", "bptc", "giam sat", "giám sát"]
+    },
+    {
+      "name": "cad_bim_engine",
+      "description": "Động cơ tự động hóa CAD/BIM, MCP Tools, Lisp, ezdxf, IFCOpenShell",
+      "keywords": ["mcp", "agent", "lisp", "ezdxf", "ifcopenshell", "script", "revit-mcp", "autocad-mcp"]
+    },
+    {
+      "name": "structural_mep",
+      "description": "Kết cấu thép nhà xưởng PEB, bê tông cốt thép, cơ điện MEP & PCCC",
+      "keywords": ["nha xuong", "nhà xưởng", "wha", "sbbg", "hop luc", "hợp lực", "zamil", "peb", "thep", "thép", "rebar", "ket cau", "kết cấu", "móng", "cột", "dầm", "sàn", "pccc"]
+    }
+  ],
+  "default_task_domain": "general_construction",
+  "entity_patterns": [
+    {"type": "STANDARD", "regex": "\\b(?:TCVN|QCVN|TT-BXD|NĐ-CP)\\s*[\\d:\\-/]+"},
+    {"type": "COMPONENT", "regex": "\\b(?:D\\d+[XY]?-\\d+|FSD-\\d+|DW-\\d+|DN-\\d+|DL-\\d+|M\\d+|C\\d+)\\b"},
+    {"type": "CONTRACTOR", "regex": "\\b(?:Coteccons|Hòa Bình|Hoa Binh|Vinhomes|Delta|Hợp Lực|Hop Luc|Zamil)\\b"}
+  ]
+}

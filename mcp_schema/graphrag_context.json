@@ -1,0 +1,26 @@
+{
+  "name": "graphrag_context",
+  "description": "Retrieve a 5-Layer Verifiable Evidence Pack (Entities, Co-occurrence, Multi-Hop Paths, BM25+RRF Document Passages, and Reconciled Spreadsheet Formula Rows).",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "question": {
+        "type": "string",
+        "description": "Question or topic to retrieve evidence for"
+      },
+      "k": {
+        "type": "integer",
+        "default": 8
+      },
+      "db_path": {
+        "type": "string"
+      },
+      "profile": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "question"
+    ]
+  }
+}

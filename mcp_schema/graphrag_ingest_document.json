@@ -1,0 +1,29 @@
+{
+  "name": "graphrag_ingest_document",
+  "description": "Ingest a document (.md, .txt, .docx, .py, .sql, .json) or directory into Document GraphRAG.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "path": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string",
+        "default": "general"
+      },
+      "task_domain": {
+        "type": "string",
+        "default": "general"
+      },
+      "db_path": {
+        "type": "string"
+      },
+      "profile": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "path"
+    ]
+  }
+}

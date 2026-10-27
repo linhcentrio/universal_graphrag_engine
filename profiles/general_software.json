@@ -1,0 +1,40 @@
+{
+  "domain_id": "general_software",
+  "domain_name": "Software Architecture, Technical Documentation & General Knowledge",
+  "description": "Bộ quy tắc đa năng cho Kỹ thuật Phần mềm, Tài liệu Hệ thống, Nghiên cứu Khoa học và Quản trị Tri thức.",
+  "skip_dirs": [".git", "__pycache__", ".venv", "venv", "node_modules", ".next", "dist", "build", "target", ".pytest_cache"],
+  "excluded_extensions": [".bak", ".tmp", ".log", ".pyc", ".pyo", ".so", ".dll", ".exe", ".ds_store", ".ttf", ".woff", ".woff2"],
+  "excluded_keywords": ["node_modules", "vendor_cache"],
+  "tier_extensions": {
+    "tier1_gold_text_tabular": [".md", ".txt", ".rst", ".pdf", ".doc", ".docx", ".xlsx", ".csv", ".json", ".yaml", ".yml", ".toml", ".py", ".rs", ".go", ".ts", ".tsx", ".js", ".sql", ".sh"],
+    "tier2_domain_binary_ground_truth": [".db", ".sqlite", ".parquet", ".arrow", ".onnx", ".safetensors", ".svg", ".drawio"],
+    "tier3_reference_archive_media": [".mp4", ".webm", ".zip", ".tar", ".gz", ".7z", ".rar"]
+  },
+  "task_domains": [
+    {
+      "name": "architecture_specs",
+      "description": "Kiến trúc hệ thống, PRD, ADR, Thiết kế API, Đặc tả kỹ thuật",
+      "keywords": ["architecture", "prd", "adr", "spec", "design", "schema", "openapi", "swagger", "kien truc", "kiến trúc"]
+    },
+    {
+      "name": "source_code_algorithms",
+      "description": "Mã nguồn lõi, Thuật toán, SDK, Backend/Frontend Services, MCP Servers",
+      "keywords": ["engine", "service", "controller", "model", "mcp", "agent", "client", "server", "core", "algorithm"]
+    },
+    {
+      "name": "testing_qa_benchmarks",
+      "description": "Kiểm thử tự động E2E, Unit Tests, Benchmarks, Báo cáo Audit",
+      "keywords": ["test", "e2e", "pytest", "benchmark", "eval", "audit", "verify", "qa"]
+    },
+    {
+      "name": "data_analytics_ml",
+      "description": "Phân tích dữ liệu, Tập huấn luyện AI/ML, Prompt Engineering, RAG",
+      "keywords": ["dataset", "corpus", "training", "sft", "rag", "graphrag", "embedding", "prompt", "fine-tune"]
+    }
+  ],
+  "default_task_domain": "general_knowledge",
+  "entity_patterns": [
+    {"type": "CODE_SYMBOL", "regex": "\\b(?:class|def|fn|interface|struct)\\s+([A-Za-z_][A-Za-z0-9_]*)"},
+    {"type": "RULE_ID", "regex": "\\b(?:RULE[-_\\s]?\\d+|ADR[-_\\s]?\\d+|TC[-_\\s]?\\d+)\\b"}
+  ]
+}
